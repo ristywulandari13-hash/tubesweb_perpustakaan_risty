@@ -1,0 +1,332 @@
+/**
+ * RISTY WRITE - PREMIUM EDITORIAL ARCHITECTURE
+ * Desain Minimalis Modern, Elegan, Bersih, dan Bebas dari Gaya AI Generatif Standard
+ */
+
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --sidebar-width: 260px;
+    
+    /* Palette Warna Editorial Kelas Atas */
+    --primary-dark: #12141c;       /* Hitam Slate Pekat */
+    --body-bg: #f8f9fa;            /* Putih bersih hangat (Off-white) */
+    --card-bg: #ffffff;            /* Putih bersih sempurna */
+    --accent-bronze: #b45309;      /* Emas/Perunggu hangat untuk aksen utama */
+    --accent-soft: #fef3c7;        /* Background aksen lembut */
+    
+    /* Warna Teks Tradisional & Mewah */
+    --text-main: #1e293b;          /* Charcoal gelap untuk keterbacaan tinggi */
+    --text-muted: #64748b;         /* Abu-abu elegan */
+    --border-color: #e2e8f0;       /* Garis pembatas super tipis & bersih */
+    
+    /* Sudut & Bayangan Organik */
+    --radius-sm: 6px;
+    --radius-md: 12px;
+    --radius-lg: 16px;
+    --shadow-sm: 0 1px 2px 0 rgba(15, 23, 42, 0.05);
+    --shadow-md: 0 4px 6px -1px rgba(15, 23, 42, 0.05), 0 2px 4px -1px rgba(15, 23, 42, 0.02);
+    --shadow-premium: 0 20px 25px -5px rgba(15, 23, 42, 0.03), 0 10px 10px -5px rgba(15, 23, 42, 0.01);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--body-bg);
+    color: var(--text-main);
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 14px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* ==========================================================================
+   SIDEBAR (SILENT LUXURY LOOK)
+   ========================================================================== */
+.app-sidebar {
+    width: var(--sidebar-width);
+    height: 100vh;
+    position: fixed;
+    top: 0; left: 0;
+    background-color: var(--primary-dark);
+    color: #ffffff;
+    z-index: 1050;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 4px 0 24px rgba(15, 23, 42, 0.05);
+    border-right: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+.sidebar-header {
+    padding: 2.5rem 1.5rem 1.5rem 1.5rem;
+}
+
+.brand-logo {
+    font-size: 1.35rem;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 2rem;
+}
+.brand-logo strong { 
+    font-weight: 400;
+    color: #94a3b8;
+    margin-left: -4px;
+}
+
+.user-profile-mini {
+    background: rgba(255, 255, 255, 0.03);
+    padding: 12px;
+    border-radius: var(--radius-md);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.avatar-box {
+    width: 36px; height: 36px;
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: var(--radius-sm);
+    display: flex; align-items: center; justify-content: center;
+    color: #cbd5e1;
+}
+
+.sidebar-nav {
+    padding: 1rem 0;
+    flex-grow: 1;
+    overflow-y: auto;
+}
+
+.nav-category-title {
+    display: block;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #475569;
+    padding: 0.75rem 1.5rem 0.4rem 1.5rem;
+    text-transform: uppercase;
+}
+
+.nav-item-link {
+    color: #94a3b8;
+    padding: 0.75rem 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.2s ease;
+    margin: 2px 12px;
+    border-radius: var(--radius-sm);
+}
+
+.nav-item-link i { 
+    font-size: 1.1rem; 
+    width: 20px; 
+    text-align: center;
+    color: #64748b;
+}
+
+.nav-item-link:hover {
+    background: rgba(255, 255, 255, 0.03);
+    color: #ffffff;
+}
+.nav-item-link:hover i { color: #ffffff; }
+
+.nav-item-link.active {
+    background: rgba(255, 255, 255, 0.07);
+    color: #ffffff;
+    font-weight: 600;
+    border-left: 3px solid var(--accent-bronze);
+    border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+    margin-left: 0;
+    padding-left: calc(1.5rem - 3px);
+}
+.nav-item-link.active i { color: var(--accent-bronze); }
+
+.nav-item-link.logout-btn { color: #f87171; }
+.nav-item-link.logout-btn:hover { background: rgba(239, 68, 68, 0.08); }
+
+.sidebar-divider {
+    height: 1px; background: rgba(255,255,255,0.05); margin: 1.5rem 12px;
+}
+
+/* ==========================================================================
+   MAIN CONTENT AREA
+   ========================================================================== */
+.app-main-viewport {
+    margin-left: var(--sidebar-width);
+    padding: 2.5rem;
+    min-height: 100vh;
+}
+
+.app-topbar {
+    background: transparent;
+    border-bottom: 1px solid var(--border-color);
+    padding: 0 0 1.5rem 0;
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center;
+    margin-bottom: 2.5rem;
+}
+
+/* ==========================================================================
+   MINIMALIST EDITORIAL CARDS
+   ========================================================================== */
+.app-main-viewport .enterprise-card,
+.app-main-viewport .card {
+    background: var(--card-bg) !important;
+    border: 1px solid var(--border-color) !important;
+    border-radius: var(--radius-md) !important;
+    box-shadow: var(--shadow-md) !important;
+    padding: 2rem !important;
+    margin-bottom: 2rem;
+    color: var(--text-main) !important;
+}
+
+.enterprise-card-header {
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 1rem;
+    margin-bottom: 1.5rem;
+    display: flex; justify-content: space-between; align-items: center;
+}
+
+/* ==========================================================================
+   WIDGETS (MATTE COLOR & MONOCHROME ICON)
+   ========================================================================== */
+.app-main-viewport .widget-card {
+    padding: 1.5rem; 
+    border-radius: var(--radius-md) !important; 
+    color: var(--text-main) !important;
+    position: relative; 
+    overflow: hidden; 
+    height: 120px; 
+    display: flex; 
+    flex-direction: column; 
+    justify-content: center;
+    border: 1px solid var(--border-color) !important;
+    background: var(--card-bg) !important;
+    box-shadow: var(--shadow-sm) !important;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.app-main-viewport .widget-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md) !important;
+}
+
+/* Indikator Garis Tipis di Atas Widget Sebagai Penanda Warna */
+.app-main-viewport .widget-blue { border-top: 4px solid #2563eb !important; }
+.app-main-viewport .widget-teal { border-top: 4px solid #0d9488 !important; }
+.app-main-viewport .widget-amber { border-top: 4px solid #d97706 !important; }
+.app-main-viewport .widget-rose { border-top: 4px solid #e11d48 !important; }
+
+.widget-title { 
+    font-size: 11px; 
+    font-weight: 700; 
+    letter-spacing: 0.5px; 
+    color: var(--text-muted); 
+    text-transform: uppercase; 
+}
+.widget-value { 
+    font-size: 2.2rem; 
+    font-weight: 800; 
+    color: var(--primary-dark);
+    margin: 2px 0; 
+    letter-spacing: -1px; 
+}
+.widget-icon { 
+    position: absolute; 
+    right: 20px; 
+    font-size: 2rem; 
+    color: #e2e8f0; 
+}
+
+/* ==========================================================================
+   INPUT & DATA TABLE
+   ========================================================================== */
+.app-main-viewport input.form-control {
+    background: #ffffff !important;
+    border: 1px solid var(--border-color) !important;
+    border-radius: var(--radius-sm) !important;
+    color: var(--text-main) !important;
+    padding: 10px 16px;
+}
+.app-main-viewport input.form-control:focus {
+    border-color: var(--text-muted) !important;
+    box-shadow: none !important;
+}
+
+.custom-data-table { 
+    border-radius: var(--radius-sm); 
+    overflow: hidden; 
+    border: 1px solid var(--border-color); 
+    background: #ffffff; 
+}
+.custom-data-table thead th {
+    background-color: #f8fafc !important;
+    color: #475569 !important;
+    font-weight: 700; 
+    text-transform: uppercase; 
+    font-size: 11px;
+    letter-spacing: 0.5px; 
+    padding: 14px 18px; 
+    border-bottom: 1px solid var(--border-color);
+}
+.custom-data-table tbody tr {
+    border-bottom: 1px solid var(--border-color);
+}
+.custom-data-table tbody tr:hover {
+    background-color: #f8fafc;
+}
+.custom-data-table tbody td { padding: 14px 18px; color: var(--text-main); font-size: 13.5px; }
+
+/* Sampul Buku Cetak */
+.img-cover-table {
+    width: 44px; height: 60px; object-fit: cover;
+    border-radius: 4px; 
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    border: 1px solid var(--border-color);
+}
+
+/* Badge Status Editorial */
+.badge-status {
+    padding: 4px 10px; border-radius: 4px; font-size: 11px; font-weight: 600;
+}
+.status-tersedia { background: #dcfce7; color: #15803d; }
+.status-dipinjam { background: #fef3c7; color: #b45309; }
+
+/* Server status badge */
+.app-topbar .badge {
+    background: #ffffff !important;
+    color: var(--text-main) !important;
+    border: 1px solid var(--border-color) !important;
+    border-radius: 20px;
+    font-weight: 500;
+}
+
+/* Matikan animasi berlebih */
+.animate-pulse { opacity: 0.8; }
+
+/* ==========================================================================
+   RESPONSIVE DESIGN
+   ========================================================================== */
+@media (max-width: 1200px) {
+    :root { --sidebar-width: 70px; }
+    .app-sidebar .brand-logo span, 
+    .app-sidebar .user-info, 
+    .app-sidebar .nav-item-link span, 
+    .app-sidebar .nav-category-title { display: none; }
+    .app-sidebar .brand-logo { justify-content: center; }
+    .app-sidebar .user-profile-mini { justify-content: center; padding: 8px; }
+    .app-sidebar .nav-item-link { justify-content: center; margin: 4px; padding: 10px; }
+    .app-sidebar .nav-item-link.active { border-left: none; border-bottom: 3px solid var(--accent-bronze); border-radius: var(--radius-sm); }
+    .app-main-viewport { margin-left: var(--sidebar-width); padding: 1.5rem; }
+}
