@@ -173,7 +173,11 @@ $total_pinjam_saya = mysqli_fetch_assoc(mysqli_query($conn, "SELECT COUNT(*) as 
                     <form method="POST" action="">
                         <div class="mb-3">
                             <label class="form-label text-dark fw-medium">Akun Anda</label>
-                            <input type="text" class="form-control bg-light text-dark fw-bold" value="risty (Anggota)" readonly>
+                            <?php
+                                $nim_display = isset($_SESSION['petugas_user']) ? htmlspecialchars($_SESSION['petugas_user']) : '';
+                                $name_display = isset($_SESSION['petugas_nama']) ? ' - ' . htmlspecialchars($_SESSION['petugas_nama']) : '';
+                            ?>
+                            <input type="text" class="form-control bg-light text-dark fw-bold" value="<?= $nim_display . $name_display; ?>" readonly>
                         </div>
                         <div class="mb-4">
                             <label class="form-label text-dark fw-medium">Masukkan Password Baru</label>

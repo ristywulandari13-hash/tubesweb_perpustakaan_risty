@@ -5,10 +5,10 @@ if (session_status() === PHP_SESSION_NONE) {
 
 date_default_timezone_set('Asia/Makassar');
 
-$db_host = "localhost";
-$db_user = "root";
-$db_pass = "";
-$db_name = "db_perpustakaan";
+$db_host = "sql303.infinityfree.com";
+$db_user = "if0_42357195";
+$db_pass = "Nxc66Uqor6";
+$db_name = "if0_42357195_db_perpustakaan";
 
 $conn = mysqli_connect($db_host, $db_user, $db_pass, $db_name);
 
